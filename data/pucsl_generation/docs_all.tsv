@@ -1,4 +1,7 @@
 doc_id	date	source_url	sha256
+20261129	2026-11-29	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	6af7ea01d88e1700069d6c77ccda85841ece65010d8e0db26ad335fa94fe596a
+20261128	2026-11-28	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	5985347162ce68d8ea68c27fd21a455c952ac46077397e02c2476110c2d086ca
+20261127	2026-11-27	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	2ecf106139d33683eb56689414880132e52a7aa39c76d903553ff135dfc988e7
 20261126	2026-11-26	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	4d43f345832838998f6a9f277f1d03f4961a897e6fba8a4a49abd2082471c329
 20261125	2026-11-25	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	9f071e54c9cbd6919e385e3a79f7577c08fca735d766958ef9b80ea87af720c7
 20261124	2026-11-24	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	74443d9ea8eddc8a54f28695238a299a670e63785e422db513eba7869451a734
