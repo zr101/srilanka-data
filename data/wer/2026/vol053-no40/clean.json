@@ -1,0 +1,1960 @@
+{
+  "volume": 53,
+  "issue": 40,
+  "publication_date": "2026-10-04",
+  "districts": [
+    {
+      "district": "Colombo",
+      "rdhs": "Colombo",
+      "district_id": "LK-11",
+      "diseases": {
+        "dengue": {
+          "week": 11,
+          "cumulative": 19604
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 19
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 5
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 21
+        },
+        "leptospirosis": {
+          "week": 0,
+          "cumulative": 239
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 18
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 2,
+          "cumulative": 424
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 89
+        },
+        "leishmaniasis": {
+          "week": 1,
+          "cumulative": 6
+        },
+        "tuberculosis": {
+          "week": 37,
+          "cumulative": 1445
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 126
+        }
+      },
+      "timeliness_pct": 97,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Gampaha",
+      "rdhs": "Gampaha",
+      "district_id": "LK-12",
+      "diseases": {
+        "dengue": {
+          "week": 15,
+          "cumulative": 16281
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 37
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 36
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "food_poisoning": {
+          "week": 3,
+          "cumulative": 30
+        },
+        "leptospirosis": {
+          "week": 4,
+          "cumulative": 385
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 6
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 15
+        },
+        "human_rabies": {
+          "week": 1,
+          "cumulative": 1
+        },
+        "chickenpox": {
+          "week": 5,
+          "cumulative": 629
+        },
+        "meningitis": {
+          "week": 2,
+          "cumulative": 231
+        },
+        "leishmaniasis": {
+          "week": 16,
+          "cumulative": 70
+        },
+        "tuberculosis": {
+          "week": 19,
+          "cumulative": 803
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 60
+        }
+      },
+      "timeliness_pct": 49,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Kalutara",
+      "rdhs": "Kalutara",
+      "district_id": "LK-13",
+      "diseases": {
+        "dengue": {
+          "week": 18,
+          "cumulative": 7888
+        },
+        "dysentery": {
+          "week": 2,
+          "cumulative": 38
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 4
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 11
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 64
+        },
+        "leptospirosis": {
+          "week": 2,
+          "cumulative": 334
+        },
+        "typhus": {
+          "week": 1,
+          "cumulative": 19
+        },
+        "viral_hepatitis": {
+          "week": 2,
+          "cumulative": 26
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 3,
+          "cumulative": 675
+        },
+        "meningitis": {
+          "week": 3,
+          "cumulative": 111
+        },
+        "leishmaniasis": {
+          "week": 1,
+          "cumulative": 16
+        },
+        "tuberculosis": {
+          "week": 15,
+          "cumulative": 421
+        },
+        "leprosy": {
+          "week": 0,
+          "cumulative": 78
+        }
+      },
+      "timeliness_pct": 89,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Kandy",
+      "rdhs": "Kandy",
+      "district_id": "LK-21",
+      "diseases": {
+        "dengue": {
+          "week": 13,
+          "cumulative": 6641
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 41
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 9
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 7
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 38
+        },
+        "leptospirosis": {
+          "week": 1,
+          "cumulative": 149
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 27
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 19
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 0,
+          "cumulative": 507
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 102
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 43
+        },
+        "tuberculosis": {
+          "week": 9,
+          "cumulative": 411
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 20
+        }
+      },
+      "timeliness_pct": 70,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Matale",
+      "rdhs": "Matale",
+      "district_id": "LK-22",
+      "diseases": {
+        "dengue": {
+          "week": 230,
+          "cumulative": 2601
+        },
+        "dysentery": {
+          "week": 1,
+          "cumulative": 21
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 5
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 7
+        },
+        "leptospirosis": {
+          "week": 10,
+          "cumulative": 170
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "viral_hepatitis": {
+          "week": 1,
+          "cumulative": 10
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 10,
+          "cumulative": 182
+        },
+        "meningitis": {
+          "week": 1,
+          "cumulative": 69
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 386
+        },
+        "tuberculosis": {
+          "week": 0,
+          "cumulative": 140
+        },
+        "leprosy": {
+          "week": 9,
+          "cumulative": 36
+        }
+      },
+      "timeliness_pct": 84,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Nuwara Eliya",
+      "rdhs": "Nuwara Eliya",
+      "district_id": "LK-23",
+      "diseases": {
+        "dengue": {
+          "week": 76,
+          "cumulative": 1202
+        },
+        "dysentery": {
+          "week": 3,
+          "cumulative": 44
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 6
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "food_poisoning": {
+          "week": 3,
+          "cumulative": 25
+        },
+        "leptospirosis": {
+          "week": 22,
+          "cumulative": 252
+        },
+        "typhus": {
+          "week": 3,
+          "cumulative": 46
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 16
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 15,
+          "cumulative": 386
+        },
+        "meningitis": {
+          "week": 4,
+          "cumulative": 167
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "tuberculosis": {
+          "week": 2,
+          "cumulative": 196
+        },
+        "leprosy": {
+          "week": 2,
+          "cumulative": 11
+        }
+      },
+      "timeliness_pct": 100,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Galle",
+      "rdhs": "Galle",
+      "district_id": "LK-31",
+      "diseases": {
+        "dengue": {
+          "week": 217,
+          "cumulative": 6472
+        },
+        "dysentery": {
+          "week": 2,
+          "cumulative": 34
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 14
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 9
+        },
+        "food_poisoning": {
+          "week": 4,
+          "cumulative": 64
+        },
+        "leptospirosis": {
+          "week": 25,
+          "cumulative": 452
+        },
+        "typhus": {
+          "week": 1,
+          "cumulative": 35
+        },
+        "viral_hepatitis": {
+          "week": 3,
+          "cumulative": 30
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 21,
+          "cumulative": 803
+        },
+        "meningitis": {
+          "week": 11,
+          "cumulative": 147
+        },
+        "leishmaniasis": {
+          "week": 4,
+          "cumulative": 6
+        },
+        "tuberculosis": {
+          "week": 2,
+          "cumulative": 339
+        },
+        "leprosy": {
+          "week": 5,
+          "cumulative": 53
+        }
+      },
+      "timeliness_pct": 77,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Hambantota",
+      "rdhs": "Hambantota",
+      "district_id": "LK-33",
+      "diseases": {
+        "dengue": {
+          "week": 30,
+          "cumulative": 2878
+        },
+        "dysentery": {
+          "week": 1,
+          "cumulative": 50
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "enteric_fever": {
+          "week": 1,
+          "cumulative": 3
+        },
+        "food_poisoning": {
+          "week": 8,
+          "cumulative": 55
+        },
+        "leptospirosis": {
+          "week": 2,
+          "cumulative": 213
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 29
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 14
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 3,
+          "cumulative": 181
+        },
+        "meningitis": {
+          "week": 1,
+          "cumulative": 56
+        },
+        "leishmaniasis": {
+          "week": 13,
+          "cumulative": 422
+        },
+        "tuberculosis": {
+          "week": 0,
+          "cumulative": 109
+        },
+        "leprosy": {
+          "week": 2,
+          "cumulative": 24
+        }
+      },
+      "timeliness_pct": 94,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Matara",
+      "rdhs": "Matara",
+      "district_id": "LK-32",
+      "diseases": {
+        "dengue": {
+          "week": 28,
+          "cumulative": 6523
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 29
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 4
+        },
+        "enteric_fever": {
+          "week": 1,
+          "cumulative": 4
+        },
+        "food_poisoning": {
+          "week": 6,
+          "cumulative": 20
+        },
+        "leptospirosis": {
+          "week": 0,
+          "cumulative": 305
+        },
+        "typhus": {
+          "week": 5,
+          "cumulative": 25
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 17
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 0,
+          "cumulative": 406
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 144
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 109
+        },
+        "tuberculosis": {
+          "week": 1,
+          "cumulative": 121
+        },
+        "leprosy": {
+          "week": 0,
+          "cumulative": 27
+        }
+      },
+      "timeliness_pct": 79,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Jaffna",
+      "rdhs": "Jaffna",
+      "district_id": "LK-41",
+      "diseases": {
+        "dengue": {
+          "week": 29,
+          "cumulative": 1131
+        },
+        "dysentery": {
+          "week": 2,
+          "cumulative": 83
+        },
+        "encephalitis": {
+          "week": 1,
+          "cumulative": 8
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 20
+        },
+        "food_poisoning": {
+          "week": 1,
+          "cumulative": 103
+        },
+        "leptospirosis": {
+          "week": 0,
+          "cumulative": 56
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 245
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 26
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 2,
+          "cumulative": 293
+        },
+        "meningitis": {
+          "week": 2,
+          "cumulative": 49
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "tuberculosis": {
+          "week": 1,
+          "cumulative": 139
+        },
+        "leprosy": {
+          "week": 2,
+          "cumulative": 14
+        }
+      },
+      "timeliness_pct": 99,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Kilinochchi",
+      "rdhs": "Kilinochchi",
+      "district_id": "LK-42",
+      "diseases": {
+        "dengue": {
+          "week": 74,
+          "cumulative": 826
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 14
+        },
+        "encephalitis": {
+          "week": 1,
+          "cumulative": 3
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 8
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "leptospirosis": {
+          "week": 10,
+          "cumulative": 96
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 12
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "chickenpox": {
+          "week": 14,
+          "cumulative": 118
+        },
+        "meningitis": {
+          "week": 5,
+          "cumulative": 23
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "tuberculosis": {
+          "week": 1,
+          "cumulative": 29
+        },
+        "leprosy": {
+          "week": 2,
+          "cumulative": 7
+        }
+      },
+      "timeliness_pct": 93,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Mannar",
+      "rdhs": "Mannar",
+      "district_id": "LK-43",
+      "diseases": {
+        "dengue": {
+          "week": 167,
+          "cumulative": 718
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "leptospirosis": {
+          "week": 4,
+          "cumulative": 51
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 4
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 6,
+          "cumulative": 72
+        },
+        "meningitis": {
+          "week": 1,
+          "cumulative": 22
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 5
+        },
+        "tuberculosis": {
+          "week": 2,
+          "cumulative": 43
+        },
+        "leprosy": {
+          "week": 2,
+          "cumulative": 7
+        }
+      },
+      "timeliness_pct": 100,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Vavuniya",
+      "rdhs": "Vavuniya",
+      "district_id": "LK-44",
+      "diseases": {
+        "dengue": {
+          "week": 59,
+          "cumulative": 430
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 22
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 4
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 13
+        },
+        "leptospirosis": {
+          "week": 8,
+          "cumulative": 118
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 4
+        },
+        "viral_hepatitis": {
+          "week": 1,
+          "cumulative": 2
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 11,
+          "cumulative": 149
+        },
+        "meningitis": {
+          "week": 2,
+          "cumulative": 38
+        },
+        "leishmaniasis": {
+          "week": 1,
+          "cumulative": 25
+        },
+        "tuberculosis": {
+          "week": 0,
+          "cumulative": 54
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 8
+        }
+      },
+      "timeliness_pct": 91,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Mullaitivu",
+      "rdhs": "Mullaitivu",
+      "district_id": "LK-45",
+      "diseases": {
+        "dengue": {
+          "week": 2,
+          "cumulative": 114
+        },
+        "dysentery": {
+          "week": 2,
+          "cumulative": 8
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "enteric_fever": {
+          "week": 1,
+          "cumulative": 2
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 13
+        },
+        "leptospirosis": {
+          "week": 0,
+          "cumulative": 37
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 6
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 2,
+          "cumulative": 15
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 10
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 10
+        },
+        "tuberculosis": {
+          "week": 2,
+          "cumulative": 28
+        },
+        "leprosy": {
+          "week": 0,
+          "cumulative": 7
+        }
+      },
+      "timeliness_pct": 65,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Batticaloa",
+      "rdhs": "Batticaloa",
+      "district_id": "LK-51",
+      "diseases": {
+        "dengue": {
+          "week": 25,
+          "cumulative": 1627
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 68
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 15
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "food_poisoning": {
+          "week": 1,
+          "cumulative": 24
+        },
+        "leptospirosis": {
+          "week": 7,
+          "cumulative": 156
+        },
+        "typhus": {
+          "week": 2,
+          "cumulative": 5
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 19
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 12,
+          "cumulative": 280
+        },
+        "meningitis": {
+          "week": 4,
+          "cumulative": 83
+        },
+        "leishmaniasis": {
+          "week": 12,
+          "cumulative": 36
+        },
+        "tuberculosis": {
+          "week": 2,
+          "cumulative": 119
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 89
+        }
+      },
+      "timeliness_pct": 97,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Ampara",
+      "rdhs": "Ampara",
+      "district_id": "LK-52",
+      "diseases": {
+        "dengue": {
+          "week": 0,
+          "cumulative": 685
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 54
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 16
+        },
+        "leptospirosis": {
+          "week": 0,
+          "cumulative": 132
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 17
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 1,
+          "cumulative": 285
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 65
+        },
+        "leishmaniasis": {
+          "week": 1,
+          "cumulative": 18
+        },
+        "tuberculosis": {
+          "week": 1,
+          "cumulative": 45
+        },
+        "leprosy": {
+          "week": 0,
+          "cumulative": 25
+        }
+      },
+      "timeliness_pct": 100,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Trincomalee",
+      "rdhs": "Trincomalee",
+      "district_id": "LK-53",
+      "diseases": {
+        "dengue": {
+          "week": 26,
+          "cumulative": 796
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 25
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 6
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 15
+        },
+        "leptospirosis": {
+          "week": 2,
+          "cumulative": 82
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 8
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 4
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 1,
+          "cumulative": 195
+        },
+        "meningitis": {
+          "week": 1,
+          "cumulative": 33
+        },
+        "leishmaniasis": {
+          "week": 12,
+          "cumulative": 34
+        },
+        "tuberculosis": {
+          "week": 3,
+          "cumulative": 117
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 8
+        }
+      },
+      "timeliness_pct": 98,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Kurunegala",
+      "rdhs": "Kurunegala",
+      "district_id": "LK-61",
+      "diseases": {
+        "dengue": {
+          "week": 54,
+          "cumulative": 3523
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 23
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 18
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 66
+        },
+        "leptospirosis": {
+          "week": 10,
+          "cumulative": 336
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 32
+        },
+        "viral_hepatitis": {
+          "week": 1,
+          "cumulative": 14
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "chickenpox": {
+          "week": 7,
+          "cumulative": 627
+        },
+        "meningitis": {
+          "week": 4,
+          "cumulative": 304
+        },
+        "leishmaniasis": {
+          "week": 2,
+          "cumulative": 334
+        },
+        "tuberculosis": {
+          "week": 8,
+          "cumulative": 249
+        },
+        "leprosy": {
+          "week": 3,
+          "cumulative": 57
+        }
+      },
+      "timeliness_pct": 61,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Puttalam",
+      "rdhs": "Puttalam",
+      "district_id": "LK-62",
+      "diseases": {
+        "dengue": {
+          "week": 19,
+          "cumulative": 1915
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 19
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 11
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "food_poisoning": {
+          "week": 1,
+          "cumulative": 10
+        },
+        "leptospirosis": {
+          "week": 1,
+          "cumulative": 202
+        },
+        "typhus": {
+          "week": 1,
+          "cumulative": 27
+        },
+        "viral_hepatitis": {
+          "week": 2,
+          "cumulative": 10
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 5
+        },
+        "chickenpox": {
+          "week": 3,
+          "cumulative": 135
+        },
+        "meningitis": {
+          "week": 2,
+          "cumulative": 144
+        },
+        "leishmaniasis": {
+          "week": 6,
+          "cumulative": 25
+        },
+        "tuberculosis": {
+          "week": 0,
+          "cumulative": 141
+        },
+        "leprosy": {
+          "week": 0,
+          "cumulative": 24
+        }
+      },
+      "timeliness_pct": 63,
+      "completeness_pct": 93
+    },
+    {
+      "district": "Anuradhapura",
+      "rdhs": "Anuradhapura",
+      "district_id": "LK-71",
+      "diseases": {
+        "dengue": {
+          "week": 0,
+          "cumulative": 1149
+        },
+        "dysentery": {
+          "week": 1,
+          "cumulative": 20
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 9
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 54
+        },
+        "leptospirosis": {
+          "week": 1,
+          "cumulative": 208
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 26
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 14
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 0,
+          "cumulative": 458
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 129
+        },
+        "leishmaniasis": {
+          "week": 2,
+          "cumulative": 600
+        },
+        "tuberculosis": {
+          "week": 3,
+          "cumulative": 206
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 52
+        }
+      },
+      "timeliness_pct": 82,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Polonnaruwa",
+      "rdhs": "Polonnaruwa",
+      "district_id": "LK-72",
+      "diseases": {
+        "dengue": {
+          "week": 4,
+          "cumulative": 840
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 25
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 7
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 60
+        },
+        "leptospirosis": {
+          "week": 2,
+          "cumulative": 228
+        },
+        "typhus": {
+          "week": 1,
+          "cumulative": 8
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 30
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "chickenpox": {
+          "week": 3,
+          "cumulative": 392
+        },
+        "meningitis": {
+          "week": 2,
+          "cumulative": 61
+        },
+        "leishmaniasis": {
+          "week": 1,
+          "cumulative": 400
+        },
+        "tuberculosis": {
+          "week": 2,
+          "cumulative": 69
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 68
+        }
+      },
+      "timeliness_pct": 98,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Badulla",
+      "rdhs": "Badulla",
+      "district_id": "LK-81",
+      "diseases": {
+        "dengue": {
+          "week": 10,
+          "cumulative": 1762
+        },
+        "dysentery": {
+          "week": 1,
+          "cumulative": 37
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 8
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 13
+        },
+        "leptospirosis": {
+          "week": 2,
+          "cumulative": 212
+        },
+        "typhus": {
+          "week": 1,
+          "cumulative": 51
+        },
+        "viral_hepatitis": {
+          "week": 1,
+          "cumulative": 122
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 3,
+          "cumulative": 354
+        },
+        "meningitis": {
+          "week": 1,
+          "cumulative": 210
+        },
+        "leishmaniasis": {
+          "week": 2,
+          "cumulative": 107
+        },
+        "tuberculosis": {
+          "week": 5,
+          "cumulative": 201
+        },
+        "leprosy": {
+          "week": 0,
+          "cumulative": 15
+        }
+      },
+      "timeliness_pct": 88,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Monaragala",
+      "rdhs": "Monaragala",
+      "district_id": "LK-82",
+      "diseases": {
+        "dengue": {
+          "week": 22,
+          "cumulative": 1330
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 15
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 2
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 12
+        },
+        "leptospirosis": {
+          "week": 1,
+          "cumulative": 229
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 31
+        },
+        "viral_hepatitis": {
+          "week": 0,
+          "cumulative": 58
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "chickenpox": {
+          "week": 5,
+          "cumulative": 197
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 88
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 173
+        },
+        "tuberculosis": {
+          "week": 3,
+          "cumulative": 103
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 20
+        }
+      },
+      "timeliness_pct": 100,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Ratnapura",
+      "rdhs": "Ratnapura",
+      "district_id": "LK-91",
+      "diseases": {
+        "dengue": {
+          "week": 37,
+          "cumulative": 5444
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 31
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 8
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 9
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 23
+        },
+        "leptospirosis": {
+          "week": 23,
+          "cumulative": 775
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 32
+        },
+        "viral_hepatitis": {
+          "week": 1,
+          "cumulative": 16
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 2,
+          "cumulative": 299
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 92
+        },
+        "leishmaniasis": {
+          "week": 9,
+          "cumulative": 179
+        },
+        "tuberculosis": {
+          "week": 5,
+          "cumulative": 309
+        },
+        "leprosy": {
+          "week": 1,
+          "cumulative": 33
+        }
+      },
+      "timeliness_pct": 81,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Kegalle",
+      "rdhs": "Kegalle",
+      "district_id": "LK-92",
+      "diseases": {
+        "dengue": {
+          "week": 3,
+          "cumulative": 2814
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 47
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 6
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 5
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 29
+        },
+        "leptospirosis": {
+          "week": 0,
+          "cumulative": 327
+        },
+        "typhus": {
+          "week": 0,
+          "cumulative": 12
+        },
+        "viral_hepatitis": {
+          "week": 1,
+          "cumulative": 14
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 4,
+          "cumulative": 577
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 81
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 13
+        },
+        "tuberculosis": {
+          "week": 8,
+          "cumulative": 250
+        },
+        "leprosy": {
+          "week": 0,
+          "cumulative": 11
+        }
+      },
+      "timeliness_pct": 83,
+      "completeness_pct": 100
+    },
+    {
+      "district": "Kalmunai",
+      "rdhs": "Kalmunai",
+      "district_id": "LK-52",
+      "diseases": {
+        "dengue": {
+          "week": 1,
+          "cumulative": 1080
+        },
+        "dysentery": {
+          "week": 0,
+          "cumulative": 44
+        },
+        "encephalitis": {
+          "week": 0,
+          "cumulative": 3
+        },
+        "enteric_fever": {
+          "week": 0,
+          "cumulative": 1
+        },
+        "food_poisoning": {
+          "week": 0,
+          "cumulative": 22
+        },
+        "leptospirosis": {
+          "week": 0,
+          "cumulative": 64
+        },
+        "typhus": {
+          "week": 1,
+          "cumulative": 2
+        },
+        "viral_hepatitis": {
+          "week": 1,
+          "cumulative": 4
+        },
+        "human_rabies": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "chickenpox": {
+          "week": 1,
+          "cumulative": 388
+        },
+        "meningitis": {
+          "week": 0,
+          "cumulative": 36
+        },
+        "leishmaniasis": {
+          "week": 0,
+          "cumulative": 0
+        },
+        "tuberculosis": {
+          "week": 3,
+          "cumulative": 95
+        },
+        "leprosy": {
+          "week": 0,
+          "cumulative": 26
+        }
+      },
+      "timeliness_pct": 94,
+      "completeness_pct": 100
+    }
+  ],
+  "total": {
+    "dengue": {
+      "week": 1170,
+      "cumulative": 96274
+    },
+    "dysentery": {
+      "week": 15,
+      "cumulative": 849
+    },
+    "encephalitis": {
+      "week": 2,
+      "cumulative": 198
+    },
+    "enteric_fever": {
+      "week": 3,
+      "cumulative": 109
+    },
+    "food_poisoning": {
+      "week": 27,
+      "cumulative": 801
+    },
+    "leptospirosis": {
+      "week": 137,
+      "cumulative": 5808
+    },
+    "typhus": {
+      "week": 16,
+      "cumulative": 699
+    },
+    "viral_hepatitis": {
+      "week": 14,
+      "cumulative": 523
+    },
+    "human_rabies": {
+      "week": 1,
+      "cumulative": 10
+    },
+    "chickenpox": {
+      "week": 136,
+      "cumulative": 9027
+    },
+    "meningitis": {
+      "week": 46,
+      "cumulative": 2584
+    },
+    "leishmaniasis": {
+      "week": 83,
+      "cumulative": 3022
+    },
+    "tuberculosis": {
+      "week": 134,
+      "cumulative": 6182
+    },
+    "leprosy": {
+      "week": 37,
+      "cumulative": 906
+    }
+  },
+  "vaccine_preventable": [
+    {
+      "disease": "AFP",
+      "provinces": {
+        "W": 0,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 0,
+        "NC": 0,
+        "U": 1,
+        "Sab": 0
+      },
+      "total_week": 1,
+      "same_week_last_year": 2,
+      "to_date": 46,
+      "to_date_last_year": 47,
+      "pct_difference": -2.1
+    },
+    {
+      "disease": "Diphtheria",
+      "provinces": {
+        "W": 0,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 0,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 0,
+      "same_week_last_year": 0,
+      "to_date": 0,
+      "to_date_last_year": 0,
+      "pct_difference": 0.0
+    },
+    {
+      "disease": "Mumps",
+      "provinces": {
+        "W": 1,
+        "C": 1,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 1,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 3,
+      "same_week_last_year": 5,
+      "to_date": 111,
+      "to_date_last_year": 115,
+      "pct_difference": -3.5
+    },
+    {
+      "disease": "Measles",
+      "provinces": {
+        "W": 2,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 1,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 3,
+      "same_week_last_year": 0,
+      "to_date": 63,
+      "to_date_last_year": 2,
+      "pct_difference": 3050.0
+    },
+    {
+      "disease": "Rubella",
+      "provinces": {
+        "W": 0,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 0,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 0,
+      "same_week_last_year": 0,
+      "to_date": 0,
+      "to_date_last_year": 0,
+      "pct_difference": 0.0
+    },
+    {
+      "disease": "CRS",
+      "provinces": {
+        "W": 0,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 0,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 0,
+      "same_week_last_year": 0,
+      "to_date": 0,
+      "to_date_last_year": 0,
+      "pct_difference": 0.0
+    },
+    {
+      "disease": "Tetanus",
+      "provinces": {
+        "W": 0,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 0,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 0,
+      "same_week_last_year": 0,
+      "to_date": 4,
+      "to_date_last_year": 4,
+      "pct_difference": 0.0
+    },
+    {
+      "disease": "Neonatal Tetanus",
+      "provinces": {
+        "W": 0,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 0,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 0,
+      "same_week_last_year": 0,
+      "to_date": 0,
+      "to_date_last_year": 0,
+      "pct_difference": 0.0
+    },
+    {
+      "disease": "Japanese Encephalitis",
+      "provinces": {
+        "W": 0,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 0,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 0,
+      "same_week_last_year": 0,
+      "to_date": 0,
+      "to_date_last_year": 4,
+      "pct_difference": -100.0
+    },
+    {
+      "disease": "Whooping Cough",
+      "provinces": {
+        "W": 1,
+        "C": 0,
+        "S": 0,
+        "N": 0,
+        "E": 0,
+        "NW": 1,
+        "NC": 0,
+        "U": 0,
+        "Sab": 0
+      },
+      "total_week": 2,
+      "same_week_last_year": 1,
+      "to_date": 24,
+      "to_date_last_year": 17,
+      "pct_difference": 41.2
+    }
+  ],
+  "malaria_cases_month": null,
+  "side_table": null,
+  "_meta": {
+    "inspection": {
+      "pdf_type": "text_based",
+      "confidence": 1.0,
+      "page_count": 4,
+      "pages_needing_ocr": [],
+      "has_encoding_issues": false,
+      "is_complex_layout": false,
+      "pages_with_tables": []
+    }
+  }
+}
