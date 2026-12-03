@@ -1,0 +1,7 @@
+{
+  "dataset": "pucsl_generation",
+  "doc_id": "20261201",
+  "date": "2026-12-01",
+  "source_url": "https://gendata.pucsl.gov.lk/api/daily-generation-statistics",
+  "sha256": "c010b3f8b9f58f7718c03a0c2aa84abe5efc38fe12d3e21cd95c851013de1132"
+}
