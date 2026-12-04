@@ -1,7 +1,7 @@
 {
   "dataset": "wer",
-  "checked_at": "2026-12-03T05:31:00.244373+00:00",
-  "last_successful_check_at": "2026-12-03T05:31:00.244373+00:00",
+  "checked_at": "2026-12-04T06:18:34.915798+00:00",
+  "last_successful_check_at": "2026-12-04T06:18:34.915798+00:00",
   "publication_date": "2026-10-04",
   "max_age_days": 21,
   "status": "overdue",
