@@ -1,11 +1,11 @@
 {
   "dataset": "pucsl_generation",
-  "checked_at": "2026-12-03T05:31:44.822963+00:00",
+  "checked_at": "2026-12-04T06:20:06.748727+00:00",
   "last_successful_check_at": "2026-12-03T05:31:44.822963+00:00",
   "publication_date": "2026-12-02",
   "max_age_days": 4,
-  "status": "ok",
-  "outcome": "updated",
-  "error": null,
-  "message": "Source checked successfully"
+  "status": "error",
+  "outcome": "failed",
+  "error": "RuntimeError: GET https://gendata.pucsl.gov.lk/api/metadata/power-plants failed after 3 attempts: 500 Server Error: Internal Server Error for url: https://gendata.pucsl.gov.lk/api/metadata/power-plants",
+  "message": "RuntimeError: GET https://gendata.pucsl.gov.lk/api/metadata/power-plants failed after 3 attempts: 500 Server Error: Internal Server Error for url: https://gendata.pucsl.gov.lk/api/metadata/power-plants"
 }
