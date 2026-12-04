@@ -1,7 +1,7 @@
 {
   "dataset": "tbill_auctions",
-  "n_docs": 22,
+  "n_docs": 23,
   "date_min": "2026-08-05",
-  "date_max": "2026-11-19",
-  "generated_at": "2026-11-19T14:41:34.281659+00:00"
+  "date_max": "2026-12-03",
+  "generated_at": "2026-12-04T06:18:33.158137+00:00"
 }

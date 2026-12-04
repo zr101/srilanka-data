@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-03",
+  "title": "03.12.2026 Press Release-TREASURY BILL AUCTION HELD ON  02 December 2026 | English",
+  "results": [
+    {
+      "tenor_days": 91,
+      "way_pct": 9.35
+    },
+    {
+      "tenor_days": 182,
+      "way_pct": 9.43
+    },
+    {
+      "tenor_days": 364,
+      "way_pct": 9.95
+    }
+  ],
+  "amounts_rs_mn": [
+    37884,
+    37884,
+    43937
+  ],
+  "text_excerpt": " +94 11 2484604 info@pdmo.gov.lk https://www.treasury.gov.lk/web/public-debt-management-office [Limited Sharing] PRESS RELEASE TREASURY BILL AUCTION HELD ON 02 DECEMBER 2026 Further to the T-bill auction held on 02 December 2026, Rs. 37,884 million was raised at phase II, from the Treasury bills bearing the International Securities Identification Number s LKA09127C055, LKA18227F048 and LKA36427L03",
+  "_meta": {
+    "inspection": {
+      "pdf_type": "text_based",
+      "confidence": 1.0,
+      "page_count": 1,
+      "pages_needing_ocr": [],
+      "has_encoding_issues": false,
+      "is_complex_layout": false,
+      "pages_with_tables": []
+    }
+  }
+}
