@@ -1,11 +1,11 @@
 {
   "dataset": "pucsl_generation",
-  "checked_at": "2026-12-04T19:54:14.489077+00:00",
-  "last_successful_check_at": "2026-12-04T19:54:14.489077+00:00",
+  "checked_at": "2026-12-05T14:41:12.907378+00:00",
+  "last_successful_check_at": "2026-12-05T14:41:12.907378+00:00",
   "publication_date": "2026-12-03",
   "max_age_days": 4,
   "status": "ok",
-  "outcome": "updated",
+  "outcome": "unchanged",
   "error": null,
   "message": "Source checked successfully"
 }
