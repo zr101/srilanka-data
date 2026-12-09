@@ -1,11 +1,11 @@
 {
   "dataset": "sltda_arrivals",
-  "generated_at": "2026-12-08T17:05:39.927610+00:00",
-  "doc_id": "202611-3b4955255c4c",
-  "date": "2026-11-26",
+  "generated_at": "2026-12-09T19:20:45.720142+00:00",
+  "doc_id": "202612-b099253be84c",
+  "date": "2026-12-06",
   "data": {
-    "reporting_date": "2026-11-26",
-    "period": "2026-11",
+    "reporting_date": "2026-12-06",
+    "period": "2026-12",
     "months": [
       {
         "month": "January",
@@ -81,12 +81,19 @@
         "month": "November",
         "arrivals_prior_ref": 195582,
         "arrivals_last_year": 212906,
-        "arrivals_this_year": 188458,
+        "arrivals_this_year": 220539,
+        "pct_change_yoy": 3.6
+      },
+      {
+        "month": "December",
+        "arrivals_prior_ref": 253169,
+        "arrivals_last_year": 258928,
+        "arrivals_this_year": 49470,
         "pct_change_yoy": null
       }
     ],
-    "ytd_total": 2050762,
-    "month_headline": 188458,
+    "ytd_total": 2132313,
+    "month_headline": 49470,
     "daily": [],
     "daily_complete": false,
     "daily_sum": 0,
@@ -94,61 +101,61 @@
       {
         "rank": 1,
         "country": "India",
-        "arrivals": 58552,
-        "share_pct": 31.0
+        "arrivals": 15031,
+        "share_pct": 30.0
       },
       {
         "rank": 2,
         "country": "Russian Federation",
-        "arrivals": 17135,
-        "share_pct": 9.0
+        "arrivals": 3952,
+        "share_pct": 8.0
       },
       {
         "rank": 3,
         "country": "United Kingdom",
-        "arrivals": 12659,
+        "arrivals": 3315,
         "share_pct": 7.0
       },
       {
         "rank": 4,
-        "country": "Germany",
-        "arrivals": 10896,
+        "country": "China",
+        "arrivals": 2929,
         "share_pct": 6.0
       },
       {
         "rank": 5,
-        "country": "China",
-        "arrivals": 10707,
-        "share_pct": 6.0
+        "country": "Australia",
+        "arrivals": 2604,
+        "share_pct": 5.0
       },
       {
         "rank": 6,
-        "country": "Australia",
-        "arrivals": 8516,
+        "country": "Germany",
+        "arrivals": 2077,
         "share_pct": 4.0
       },
       {
         "rank": 7,
         "country": "France",
-        "arrivals": 6750,
-        "share_pct": 4.0
+        "arrivals": 1423,
+        "share_pct": 3.0
       },
       {
         "rank": 8,
         "country": "United States",
-        "arrivals": 4896,
+        "arrivals": 1254,
         "share_pct": 3.0
       },
       {
         "rank": 9,
-        "country": "Maldives",
-        "arrivals": 3451,
+        "country": "Spain",
+        "arrivals": 1136,
         "share_pct": 2.0
       },
       {
         "rank": 10,
-        "country": "Poland",
-        "arrivals": 3346,
+        "country": "Maldives",
+        "arrivals": 994,
         "share_pct": 2.0
       }
     ],
@@ -156,108 +163,108 @@
       {
         "rank": 1,
         "country": "India",
-        "arrivals": 558177
+        "arrivals": 582752
       },
       {
         "rank": 2,
         "country": "United Kingdom",
-        "arrivals": 185788
+        "arrivals": 191354
       },
       {
         "rank": 3,
         "country": "China",
-        "arrivals": 134447
+        "arrivals": 139214
       },
       {
         "rank": 4,
         "country": "Germany",
-        "arrivals": 116201
+        "arrivals": 119862
       },
       {
         "rank": 5,
         "country": "Russian Federation",
-        "arrivals": 106876
+        "arrivals": 113693
       },
       {
         "rank": 6,
         "country": "Australia",
-        "arrivals": 104014
+        "arrivals": 108221
       },
       {
         "rank": 7,
         "country": "France",
-        "arrivals": 90652
+        "arrivals": 93032
       },
       {
         "rank": 8,
         "country": "United States",
-        "arrivals": 54331
+        "arrivals": 56431
       },
       {
         "rank": 9,
         "country": "Netherlands",
-        "arrivals": 45977
+        "arrivals": 47175
       },
       {
         "rank": 10,
         "country": "Bangladesh",
-        "arrivals": 40674
+        "arrivals": 41976
       },
       {
         "rank": 11,
         "country": "Canada",
-        "arrivals": 39080
+        "arrivals": 40151
       },
       {
         "rank": 12,
         "country": "Japan",
-        "arrivals": 38602
+        "arrivals": 39555
       },
       {
         "rank": 13,
         "country": "Maldives",
-        "arrivals": 37613
+        "arrivals": 39199
       },
       {
         "rank": 14,
         "country": "Italy",
-        "arrivals": 35418
+        "arrivals": 36855
       },
       {
         "rank": 15,
         "country": "Spain",
-        "arrivals": 33170
+        "arrivals": 35057
       },
       {
         "rank": 16,
         "country": "Poland",
-        "arrivals": 31467
+        "arrivals": 33121
       },
       {
         "rank": 17,
         "country": "Switzerland",
-        "arrivals": 28125
+        "arrivals": 28889
       },
       {
         "rank": 18,
         "country": "Pakistan",
-        "arrivals": 23958
+        "arrivals": 24769
       },
       {
         "rank": 19,
         "country": "Israel",
-        "arrivals": 22966
+        "arrivals": 24155
       },
       {
         "rank": 20,
         "country": "Malaysia",
-        "arrivals": 21869
+        "arrivals": 22927
       }
     ],
     "_meta": {
       "inspection": {
         "pdf_type": "text_based",
-        "confidence": 1.0,
+        "confidence": 0.857,
         "page_count": 7,
         "pages_needing_ocr": [],
         "has_encoding_issues": false,
