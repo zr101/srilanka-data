@@ -1,46 +1,31 @@
 {
   "dataset": "tbill_auctions",
-  "generated_at": "2026-12-09T19:20:40.968851+00:00",
-  "doc_id": "20261209-3b13f7bb",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T21:16:02.860640+00:00",
+  "doc_id": "20261210-e00e4d1a",
+  "date": "2026-12-10",
   "data": {
-    "date": "2026-12-09",
-    "title": "09.12.2026 Press Release-TREASURY BILL AUCTION HELD ON  09 December 2026 | English",
-    "phase": 1,
+    "date": "2026-12-10",
+    "title": "10.12.2026 Press Release-TREASURY BILL AUCTION HELD ON  09 December 2026 | English",
     "results": [
       {
         "tenor_days": 91,
-        "isin": "LKA09127C121",
-        "offered_rs_mn": 30000,
-        "bids_rs_mn": 42014,
-        "accepted_rs_mn": 11452,
-        "way_pct": 9.35,
-        "way_last_auction_pct": 9.35
+        "way_pct": 9.35
       },
       {
         "tenor_days": 182,
-        "isin": "LKA18227F113",
-        "offered_rs_mn": 15000,
-        "bids_rs_mn": 23491,
-        "accepted_rs_mn": 3301,
-        "way_pct": 9.43,
-        "way_last_auction_pct": 9.43
+        "way_pct": 9.43
       },
       {
         "tenor_days": 364,
-        "isin": "LKA36427L107",
-        "offered_rs_mn": 15000,
-        "bids_rs_mn": 16992,
-        "accepted_rs_mn": 2170,
-        "way_pct": 9.95,
-        "way_last_auction_pct": 9.95
+        "way_pct": 9.95
       }
     ],
-    "totals": {
-      "offered_rs_mn": 60000,
-      "bids_rs_mn": 82497,
-      "accepted_rs_mn": 16923
-    },
+    "amounts_rs_mn": [
+      12527,
+      12527,
+      29450
+    ],
+    "text_excerpt": " +94 11 2484604 info@pdmo.gov.lk https://www.treasury.gov.lk/web/public-debt-management-office [Limited Sharing] PRESS RELEASE TREASURY BILL AUCTION HELD ON 09 DECEMBER 2026 Further to the T-bill auction held on 09 December 2026, Rs. 12,527 million was raised at phase II, from the Treasury bills bearing the International Securities Identification Number s LKA09127C121, LKA18227F113 and LKA36427L10",
     "_meta": {
       "inspection": {
         "pdf_type": "text_based",
