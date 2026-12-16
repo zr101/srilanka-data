@@ -1,31 +1,46 @@
 {
   "dataset": "tbill_auctions",
-  "generated_at": "2026-12-10T21:16:02.860640+00:00",
-  "doc_id": "20261210-e00e4d1a",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-16T16:17:46.713274+00:00",
+  "doc_id": "20261216-6dcc0aea",
+  "date": "2026-12-16",
   "data": {
-    "date": "2026-12-10",
-    "title": "10.12.2026 Press Release-TREASURY BILL AUCTION HELD ON  09 December 2026 | English",
+    "date": "2026-12-16",
+    "title": "16.12.2026 Press Release-TREASURY BILL AUCTION HELD ON  16 December 2026 | English",
+    "phase": 1,
     "results": [
       {
         "tenor_days": 91,
-        "way_pct": 9.35
+        "isin": "LKA09127C196",
+        "offered_rs_mn": 30000,
+        "bids_rs_mn": 68005,
+        "accepted_rs_mn": 6772,
+        "way_pct": 9.34,
+        "way_last_auction_pct": 9.35
       },
       {
         "tenor_days": 182,
-        "way_pct": 9.43
+        "isin": "LKA18227F188",
+        "offered_rs_mn": 15000,
+        "bids_rs_mn": 20379,
+        "accepted_rs_mn": 6193,
+        "way_pct": 9.43,
+        "way_last_auction_pct": 9.43
       },
       {
         "tenor_days": 364,
-        "way_pct": 9.95
+        "isin": "LKA36427L172",
+        "offered_rs_mn": 15000,
+        "bids_rs_mn": 29407,
+        "accepted_rs_mn": 12351,
+        "way_pct": 9.95,
+        "way_last_auction_pct": 9.95
       }
     ],
-    "amounts_rs_mn": [
-      12527,
-      12527,
-      29450
-    ],
-    "text_excerpt": " +94 11 2484604 info@pdmo.gov.lk https://www.treasury.gov.lk/web/public-debt-management-office [Limited Sharing] PRESS RELEASE TREASURY BILL AUCTION HELD ON 09 DECEMBER 2026 Further to the T-bill auction held on 09 December 2026, Rs. 12,527 million was raised at phase II, from the Treasury bills bearing the International Securities Identification Number s LKA09127C121, LKA18227F113 and LKA36427L10",
+    "totals": {
+      "offered_rs_mn": 60000,
+      "bids_rs_mn": 117791,
+      "accepted_rs_mn": 25316
+    },
     "_meta": {
       "inspection": {
         "pdf_type": "text_based",

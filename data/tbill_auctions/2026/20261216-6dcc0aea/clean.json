@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "title": "16.12.2026 Press Release-TREASURY BILL AUCTION HELD ON  16 December 2026 | English",
+  "phase": 1,
+  "results": [
+    {
+      "tenor_days": 91,
+      "isin": "LKA09127C196",
+      "offered_rs_mn": 30000,
+      "bids_rs_mn": 68005,
+      "accepted_rs_mn": 6772,
+      "way_pct": 9.34,
+      "way_last_auction_pct": 9.35
+    },
+    {
+      "tenor_days": 182,
+      "isin": "LKA18227F188",
+      "offered_rs_mn": 15000,
+      "bids_rs_mn": 20379,
+      "accepted_rs_mn": 6193,
+      "way_pct": 9.43,
+      "way_last_auction_pct": 9.43
+    },
+    {
+      "tenor_days": 364,
+      "isin": "LKA36427L172",
+      "offered_rs_mn": 15000,
+      "bids_rs_mn": 29407,
+      "accepted_rs_mn": 12351,
+      "way_pct": 9.95,
+      "way_last_auction_pct": 9.95
+    }
+  ],
+  "totals": {
+    "offered_rs_mn": 60000,
+    "bids_rs_mn": 117791,
+    "accepted_rs_mn": 25316
+  },
+  "_meta": {
+    "inspection": {
+      "pdf_type": "text_based",
+      "confidence": 1.0,
+      "page_count": 1,
+      "pages_needing_ocr": [],
+      "has_encoding_issues": false,
+      "is_complex_layout": false,
+      "pages_with_tables": []
+    }
+  }
+}
