@@ -1,8 +1,8 @@
 {
   "dataset": "pucsl_generation",
-  "checked_at": "2026-12-14T23:14:35.525412+00:00",
-  "last_successful_check_at": "2026-12-14T23:14:35.525412+00:00",
-  "publication_date": "2026-12-13",
+  "checked_at": "2026-12-16T01:30:52.386042+00:00",
+  "last_successful_check_at": "2026-12-16T01:30:52.386042+00:00",
+  "publication_date": "2026-12-14",
   "max_age_days": 4,
   "status": "ok",
   "outcome": "updated",
