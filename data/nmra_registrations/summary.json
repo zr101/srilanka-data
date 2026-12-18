@@ -1,7 +1,7 @@
 {
   "dataset": "nmra_registrations",
-  "n_docs": 8,
+  "n_docs": 9,
   "date_min": "2026-07-30",
-  "date_max": "2026-11-02",
-  "generated_at": "2026-11-18T14:31:05.874218+00:00"
+  "date_max": "2026-12-16",
+  "generated_at": "2026-12-18T11:34:50.498511+00:00"
 }
