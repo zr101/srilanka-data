@@ -1,7 +1,7 @@
 {
   "dataset": "sltda_arrivals",
-  "checked_at": "2026-12-18T11:34:56.892862+00:00",
-  "last_successful_check_at": "2026-12-18T11:34:56.892862+00:00",
+  "checked_at": "2026-12-19T11:00:26.133545+00:00",
+  "last_successful_check_at": "2026-12-19T11:00:26.133545+00:00",
   "publication_date": "2026-12-16",
   "max_age_days": 65,
   "status": "ok",
