@@ -1,11 +1,11 @@
 {
   "dataset": "nmra_registrations",
-  "checked_at": "2026-12-18T11:34:50.524523+00:00",
-  "last_successful_check_at": "2026-12-18T11:34:50.524523+00:00",
+  "checked_at": "2026-12-19T11:00:18.968131+00:00",
+  "last_successful_check_at": "2026-12-19T11:00:18.968131+00:00",
   "publication_date": "2026-12-16",
   "max_age_days": 45,
   "status": "ok",
-  "outcome": "updated",
+  "outcome": "unchanged",
   "error": null,
   "message": "Source checked successfully"
 }
