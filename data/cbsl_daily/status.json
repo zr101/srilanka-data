@@ -1,11 +1,11 @@
 {
   "dataset": "cbsl_daily",
-  "checked_at": "2026-12-23T12:39:54.794521+00:00",
+  "checked_at": "2026-12-24T12:46:33.271368+00:00",
   "last_successful_check_at": "2026-11-18T14:31:09.444277+00:00",
   "publication_date": "2026-11-17",
   "max_age_days": 4,
   "status": "error",
   "outcome": "failed",
-  "error": "RuntimeError: GET https://www.cbsl.gov.lk/sites/default/files/daily_economic_indicators_20261223_e.pdf: HTTP 403; source access failed",
-  "message": "RuntimeError: GET https://www.cbsl.gov.lk/sites/default/files/daily_economic_indicators_20261223_e.pdf: HTTP 403; source access failed"
+  "error": "RuntimeError: GET https://www.cbsl.gov.lk/sites/default/files/daily_economic_indicators_20261224_e.pdf: HTTP 403; source access failed",
+  "message": "RuntimeError: GET https://www.cbsl.gov.lk/sites/default/files/daily_economic_indicators_20261224_e.pdf: HTTP 403; source access failed"
 }
