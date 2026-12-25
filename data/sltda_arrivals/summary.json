@@ -1,7 +1,7 @@
 {
   "dataset": "sltda_arrivals",
-  "n_docs": 22,
+  "n_docs": 23,
   "date_min": "2026-01-31",
-  "date_max": "2026-12-20",
-  "generated_at": "2026-12-24T12:46:40.357273+00:00"
+  "date_max": "2026-12-23",
+  "generated_at": "2026-12-25T12:35:01.079932+00:00"
 }
