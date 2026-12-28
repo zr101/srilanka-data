@@ -1,4 +1,8 @@
 doc_id	date	source_url	sha256
+20261227	2026-12-27	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	3efd6cac05003e4c2585350adb047e9e7f75d5d2e38a3791cde964e9ce8ce541
+20261226	2026-12-26	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	d0a7da24edc630a1fc9c87708d9efbc8319018620b08e04ddd212d49a5a27590
+20261225	2026-12-25	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	08d1b872b7d92c8ae8e5633658ab37dab6585e0b89edd96ba67815f1b6fff6a2
+20261224	2026-12-24	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	afa9758e972bb066f367d712cd0fea69a11bfeebda8868b0104f3758505db818
 20261223	2026-12-23	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	c232e727151115a2ca9bb87e825ec4f18e18b4faae646550af09eb2a1c85876e
 20261222	2026-12-22	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	1a9521b22c5c39090425830999843752249b5e5849a23a815f91a2bdca5fe71e
 20261221	2026-12-21	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	9cad739da2c6fac3b5e89b0faa1cf8aac3690d0c2c9f91e74634ff96c64f148a
@@ -95,7 +99,3 @@ doc_id	date	source_url	sha256
 20260921	2026-09-21	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	0d78a2fdce8ad7ca5c48bbf9e52f2890f202a948f3ec44fcdc94635945438bc0
 20260909	2026-09-09	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	3a80eb760b8dfe419193d3bb1d06b2a62a33fe17ce08a2d6dbbca0ab05e06a42
 20260908	2026-09-08	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	780de1eb2d01576d80cbdb31b106c6c18750a133b4975dbcb1dab42f4f476fe4
-20260907	2026-09-07	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	66388fe531a6d2c505e503048677df65a8a8824d761cf9ad1bb568dee2e89718
-20260906	2026-09-06	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	9bde1a6e25e99348f932b6584f37233b2ea5042d658206107a1b8e01d7e74c70
-20260905	2026-09-05	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	0e73f335394e0617850105ee1c571f35718a8e2a6bf136ada7dad925f0058c0d
-20260904	2026-09-04	https://gendata.pucsl.gov.lk/api/daily-generation-statistics	7a349d62b1827ef1dcacee721da7336a610973763801ce8d78d0de70a729328b
