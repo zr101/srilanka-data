@@ -1,11 +1,11 @@
 {
   "dataset": "sltda_arrivals",
-  "checked_at": "2026-12-28T14:46:48.012784+00:00",
-  "last_successful_check_at": "2026-12-28T14:46:48.012784+00:00",
+  "checked_at": "2026-12-29T13:54:26.306578+00:00",
+  "last_successful_check_at": "2026-12-29T13:54:26.306578+00:00",
   "publication_date": "2026-12-27",
   "max_age_days": 65,
   "status": "ok",
-  "outcome": "updated",
+  "outcome": "unchanged",
   "error": null,
   "message": "Source checked successfully"
 }
