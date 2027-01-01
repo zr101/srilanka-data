@@ -1,31 +1,31 @@
 {
   "dataset": "pucsl_generation",
-  "generated_at": "2026-12-31T13:26:30.679245+00:00",
-  "doc_id": "20261230",
-  "date": "2026-12-30",
+  "generated_at": "2027-01-01T13:56:17.069237+00:00",
+  "doc_id": "20261231",
+  "date": "2026-12-31",
   "data": {
-    "date": "2026-12-30",
-    "report_date": "2026-12-29T18:30:00.000Z",
-    "total_generation_mwh": 60512.0,
-    "renewable_share_pct": 65.2,
+    "date": "2026-12-31",
+    "report_date": "2026-12-30T18:30:00.000Z",
+    "total_generation_mwh": 58861.0,
+    "renewable_share_pct": 66.8,
     "generation_by_fuel_mwh": {
-      "Major Hydro": 21662.0,
-      "Coal": 11885.0,
-      "Rooftop Solar (Est.)": 10176.0,
-      "Oil (CEB)": 6040.0,
-      "Mini Hydro (Telemetered)": 3527.0,
-      "Mini Hydro (Estimated)": 2350.0,
-      "Oil (IPP)": 2160.0,
-      "Wind": 1468.0,
-      "Solar": 943.0,
-      "Biomass and Waste Heat": 301.0,
+      "Major Hydro": 22318.0,
+      "Coal": 12042.0,
+      "Rooftop Solar (Est.)": 9410.0,
+      "Oil (CEB)": 5058.0,
+      "Mini Hydro (Telemetered)": 3458.0,
+      "Mini Hydro (Estimated)": 2304.0,
+      "Wind": 1558.0,
+      "Oil (IPP)": 1537.0,
+      "Solar": 880.0,
+      "Biomass and Waste Heat": 296.0,
       "BESS": 0.0
     },
     "plants": [
       {
         "plant_id": 1,
         "plant_name": "Sapu. Station - A",
-        "mwh": 797,
+        "mwh": 779,
         "available_capacity_mwh": 64,
         "fuel": "Oil (CEB)",
         "is_renewable": false
@@ -33,7 +33,7 @@
       {
         "plant_id": 3,
         "plant_name": "Old Laxapana",
-        "mwh": 923,
+        "mwh": 858,
         "available_capacity_mwh": 44.2,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -41,7 +41,7 @@
       {
         "plant_id": 4,
         "plant_name": "Canyon",
-        "mwh": 474,
+        "mwh": 408,
         "available_capacity_mwh": 60,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -49,7 +49,7 @@
       {
         "plant_id": 5,
         "plant_name": "New Laxapana",
-        "mwh": 1478,
+        "mwh": 1485,
         "available_capacity_mwh": 100,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -57,7 +57,7 @@
       {
         "plant_id": 6,
         "plant_name": "Wimalasurendra",
-        "mwh": 332,
+        "mwh": 348,
         "available_capacity_mwh": 50,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -65,7 +65,7 @@
       {
         "plant_id": 7,
         "plant_name": "Polpitiya",
-        "mwh": 1281,
+        "mwh": 1194,
         "available_capacity_mwh": 75,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -73,7 +73,7 @@
       {
         "plant_id": 8,
         "plant_name": "Broadlands",
-        "mwh": 316,
+        "mwh": 273,
         "available_capacity_mwh": 35,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -81,7 +81,7 @@
       {
         "plant_id": 9,
         "plant_name": "Kotmale",
-        "mwh": 1210,
+        "mwh": 1300,
         "available_capacity_mwh": 134,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -89,7 +89,7 @@
       {
         "plant_id": 10,
         "plant_name": "Victoria",
-        "mwh": 3651,
+        "mwh": 3721,
         "available_capacity_mwh": 240,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -97,7 +97,7 @@
       {
         "plant_id": 11,
         "plant_name": "Randenigala",
-        "mwh": 3008,
+        "mwh": 3013,
         "available_capacity_mwh": 126,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -105,7 +105,7 @@
       {
         "plant_id": 12,
         "plant_name": "Rantambe",
-        "mwh": 992,
+        "mwh": 1090,
         "available_capacity_mwh": 50,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -113,7 +113,7 @@
       {
         "plant_id": 13,
         "plant_name": "Ukuwela",
-        "mwh": 403,
+        "mwh": 466,
         "available_capacity_mwh": 40,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -121,7 +121,7 @@
       {
         "plant_id": 14,
         "plant_name": "Bowathenna",
-        "mwh": 564,
+        "mwh": 710,
         "available_capacity_mwh": 40,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -129,7 +129,7 @@
       {
         "plant_id": 15,
         "plant_name": "Upper Kotmale",
-        "mwh": 1787,
+        "mwh": 1756,
         "available_capacity_mwh": 75,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -137,7 +137,7 @@
       {
         "plant_id": 16,
         "plant_name": "Nillambe",
-        "mwh": 47,
+        "mwh": 22,
         "available_capacity_mwh": 3,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -145,7 +145,7 @@
       {
         "plant_id": 17,
         "plant_name": "Samanalawewa",
-        "mwh": 1368,
+        "mwh": 1763,
         "available_capacity_mwh": 120,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -153,7 +153,7 @@
       {
         "plant_id": 18,
         "plant_name": "Kukule",
-        "mwh": 768,
+        "mwh": 815,
         "available_capacity_mwh": 75,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -161,7 +161,7 @@
       {
         "plant_id": 19,
         "plant_name": "Inginiyagala",
-        "mwh": 104,
+        "mwh": 108,
         "available_capacity_mwh": 7,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -169,7 +169,7 @@
       {
         "plant_id": 20,
         "plant_name": "Udawalawe",
-        "mwh": 46,
+        "mwh": 45,
         "available_capacity_mwh": 3.1,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -177,7 +177,7 @@
       {
         "plant_id": 26,
         "plant_name": "Sapu. Station - B",
-        "mwh": 938,
+        "mwh": 827,
         "available_capacity_mwh": 54,
         "fuel": "Oil (CEB)",
         "is_renewable": false
@@ -185,7 +185,7 @@
       {
         "plant_id": 28,
         "plant_name": "Uthuru Janani",
-        "mwh": 392,
+        "mwh": 347,
         "available_capacity_mwh": 24,
         "fuel": "Oil (CEB)",
         "is_renewable": false
@@ -193,15 +193,15 @@
       {
         "plant_id": 29,
         "plant_name": "Power Barge",
-        "mwh": 750,
-        "available_capacity_mwh": 0,
+        "mwh": 375,
+        "available_capacity_mwh": 43,
         "fuel": "Oil (CEB)",
         "is_renewable": false
       },
       {
         "plant_id": 31,
         "plant_name": "DPP_KPS_Mathu",
-        "mwh": 0,
+        "mwh": 20,
         "available_capacity_mwh": 13.6,
         "fuel": "Oil (CEB)",
         "is_renewable": false
@@ -209,7 +209,7 @@
       {
         "plant_id": 32,
         "plant_name": "LVPS 1",
-        "mwh": 5850,
+        "mwh": 5898,
         "available_capacity_mwh": 260,
         "fuel": "Coal",
         "is_renewable": false
@@ -217,7 +217,7 @@
       {
         "plant_id": 33,
         "plant_name": "LVPS 2",
-        "mwh": 6035,
+        "mwh": 6144,
         "available_capacity_mwh": 270,
         "fuel": "Coal",
         "is_renewable": false
@@ -233,7 +233,7 @@
       {
         "plant_id": 40,
         "plant_name": "West Coast",
-        "mwh": 1710,
+        "mwh": 1537,
         "available_capacity_mwh": 270,
         "fuel": "Oil (IPP)",
         "is_renewable": false
@@ -241,7 +241,7 @@
       {
         "plant_id": 50,
         "plant_name": "Solar Ground Mounted",
-        "mwh": 943,
+        "mwh": 880,
         "available_capacity_mwh": 0,
         "fuel": "Solar",
         "is_renewable": false
@@ -249,7 +249,7 @@
       {
         "plant_id": 51,
         "plant_name": "Biomass + W2E6",
-        "mwh": 301,
+        "mwh": 296,
         "available_capacity_mwh": 0,
         "fuel": "Biomass and Waste Heat",
         "is_renewable": true
@@ -257,7 +257,7 @@
       {
         "plant_id": 53,
         "plant_name": "Minihydro Telemetered",
-        "mwh": 3527,
+        "mwh": 3458,
         "available_capacity_mwh": 0,
         "fuel": "Mini Hydro (Telemetered)",
         "is_renewable": true
@@ -265,7 +265,7 @@
       {
         "plant_id": 54,
         "plant_name": "Minihydro Estimated",
-        "mwh": 2350,
+        "mwh": 2304,
         "available_capacity_mwh": 0,
         "fuel": "Mini Hydro (Estimated)",
         "is_renewable": true
@@ -273,15 +273,15 @@
       {
         "plant_id": 56,
         "plant_name": "KPS_DPP_HAMBA",
-        "mwh": 0,
-        "available_capacity_mwh": 16.3,
+        "mwh": 22,
+        "available_capacity_mwh": 15.7,
         "fuel": "Oil (CEB)",
         "is_renewable": false
       },
       {
         "plant_id": 57,
         "plant_name": "KCCP",
-        "mwh": 3163,
+        "mwh": 2688,
         "available_capacity_mwh": 121,
         "fuel": "Oil (CEB)",
         "is_renewable": false
@@ -305,7 +305,7 @@
       {
         "plant_id": 68,
         "plant_name": "Solar - Rooftop",
-        "mwh": 10176,
+        "mwh": 9410,
         "available_capacity_mwh": 0,
         "fuel": "Rooftop Solar (Est.)",
         "is_renewable": true
@@ -313,7 +313,7 @@
       {
         "plant_id": 71,
         "plant_name": "Wind (CEB)",
-        "mwh": 717,
+        "mwh": 847,
         "available_capacity_mwh": 0,
         "fuel": "Wind",
         "is_renewable": true
@@ -321,7 +321,7 @@
       {
         "plant_id": 85,
         "plant_name": "Uma Oya",
-        "mwh": 2910,
+        "mwh": 2943,
         "available_capacity_mwh": 120,
         "fuel": "Major Hydro",
         "is_renewable": true
@@ -329,7 +329,7 @@
       {
         "plant_id": 86,
         "plant_name": "Sobadhanavi",
-        "mwh": 450,
+        "mwh": 0,
         "available_capacity_mwh": 312,
         "fuel": "Oil (IPP)",
         "is_renewable": false
@@ -337,7 +337,7 @@
       {
         "plant_id": 106,
         "plant_name": "Wind (IPP)",
-        "mwh": 751,
+        "mwh": 711,
         "available_capacity_mwh": 0,
         "fuel": "Wind",
         "is_renewable": true

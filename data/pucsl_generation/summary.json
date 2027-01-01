@@ -1,7 +1,7 @@
 {
   "dataset": "pucsl_generation",
-  "n_docs": 142,
+  "n_docs": 143,
   "date_min": "2026-07-31",
-  "date_max": "2026-12-30",
-  "generated_at": "2026-12-31T13:26:30.680072+00:00"
+  "date_max": "2026-12-31",
+  "generated_at": "2027-01-01T13:56:17.070144+00:00"
 }
